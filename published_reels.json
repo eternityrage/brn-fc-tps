@@ -17127,5 +17127,23 @@
       "error": "Start Phase Failed: No response",
       "platform": "facebook"
     }
+  },
+  {
+    "timestamp": "2026-12-01T09:23:10.485342+00:00Z",
+    "page_id": "1319646877895110",
+    "page_name": "BrainFocus Taps",
+    "video_file": "reel_brainfocus_waterfall_cascade_hammer_and_pick_brown_circle_20261201_092305.mp4",
+    "family_id": 16,
+    "family_name": "Liquid Waterfall Cascades",
+    "mode": "waterfall_cascade",
+    "hero": "hammer_and_pick",
+    "item": "brown_circle",
+    "title": "Microsecond Precision Test: Freeze The Exact Frame! \u23f1\ufe0f",
+    "pinned_comment": "\ud83c\udfaf REFLEX TEST: How many attempts did it take you to get a 100% perfect match? Drop your screenshot below \ud83d\udc47 #BrainFocus",
+    "facebook": {
+      "status": "failed",
+      "error": "Start Phase Failed: No response",
+      "platform": "facebook"
+    }
   }
 ]
