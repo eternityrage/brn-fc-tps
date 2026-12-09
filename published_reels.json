@@ -17757,5 +17757,23 @@
       "error": "Start Phase Failed: No response",
       "platform": "facebook"
     }
+  },
+  {
+    "timestamp": "2026-12-09T04:45:57.139762+00:00Z",
+    "page_id": "1319646877895110",
+    "page_name": "BrainFocus Taps",
+    "video_file": "reel_brainfocus_black_hole_event_horizon_game_die_cl_button_20261209_044553.mp4",
+    "family_id": 18,
+    "family_name": "Magnetic Attraction Fields",
+    "mode": "black_hole_event_horizon",
+    "hero": "game_die",
+    "item": "cl_button",
+    "title": "Can You Hit 100% Match? Tap Pause to Win! \ud83e\udde9",
+    "pinned_comment": "\ud83c\udfaf REFLEX TEST: How many attempts did it take you to get a 100% perfect match? Drop your screenshot below \ud83d\udc47 #BrainFocus",
+    "facebook": {
+      "status": "failed",
+      "error": "Start Phase Failed: No response",
+      "platform": "facebook"
+    }
   }
 ]
