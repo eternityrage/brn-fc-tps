@@ -17883,5 +17883,23 @@
       "error": "Start Phase Failed: No response",
       "platform": "facebook"
     }
+  },
+  {
+    "timestamp": "2026-12-11T04:19:58.749518+00:00Z",
+    "page_id": "1319646877895110",
+    "page_name": "BrainFocus Taps",
+    "video_file": "reel_brainfocus_slot_jackpot_frenzy_face_with_open_eyes_and_hand_over_mouth_guitar_20261211_041955.mp4",
+    "family_id": 25,
+    "family_name": "Casino Roulette Wheels",
+    "mode": "slot_jackpot_frenzy",
+    "hero": "face_with_open_eyes_and_hand_over_mouth",
+    "item": "guitar",
+    "title": "Microsecond Precision Test: Freeze The Exact Frame! \u23f1\ufe0f",
+    "pinned_comment": "\ud83c\udfaf REFLEX TEST: How many attempts did it take you to get a 100% perfect match? Drop your screenshot below \ud83d\udc47 #BrainFocus",
+    "facebook": {
+      "status": "failed",
+      "error": "Start Phase Failed: No response",
+      "platform": "facebook"
+    }
   }
 ]
