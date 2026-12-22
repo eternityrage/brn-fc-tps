@@ -18963,5 +18963,23 @@
       "error": "Start Phase Failed: No response",
       "platform": "facebook"
     }
+  },
+  {
+    "timestamp": "2026-12-22T18:07:11.352300+00:00Z",
+    "page_id": "1319646877895110",
+    "page_name": "BrainFocus Taps",
+    "video_file": "reel_brainfocus_isometric_cube_align_magic_wand_rightwards_hand_20261222_180707.mp4",
+    "family_id": 41,
+    "family_name": "Isometric Axonometric Cubes",
+    "mode": "isometric_cube_align",
+    "hero": "magic_wand",
+    "item": "rightwards_hand",
+    "title": "99% Fail This Reflex Test! Can You Pause in Time? \u26a1",
+    "pinned_comment": "\u26a1 DID YOU PAUSE IN TIME? Post your screenshot in the comments! If you nailed it on the 1st try, you have top 1% reaction speed! \ud83d\ude80",
+    "facebook": {
+      "status": "failed",
+      "error": "Start Phase Failed: No response",
+      "platform": "facebook"
+    }
   }
 ]
