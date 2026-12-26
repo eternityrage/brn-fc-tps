@@ -19305,5 +19305,23 @@
       "error": "Start Phase Failed: No response",
       "platform": "facebook"
     }
+  },
+  {
+    "timestamp": "2026-12-26T12:58:55.876903+00:00Z",
+    "page_id": "1319646877895110",
+    "page_name": "BrainFocus Taps",
+    "video_file": "reel_brainfocus_spring_trap_release_cloud_with_lightning_and_rain_one_thirty_20261226_125852.mp4",
+    "family_id": 7,
+    "family_name": "Elastic Springs & Snaps",
+    "mode": "spring_trap_release",
+    "hero": "cloud_with_lightning_and_rain",
+    "item": "one_thirty",
+    "title": "Microsecond Precision Test: Freeze The Exact Frame! \u23f1\ufe0f",
+    "pinned_comment": "\ud83c\udfaf REFLEX TEST: How many attempts did it take you to get a 100% perfect match? Drop your screenshot below \ud83d\udc47 #BrainFocus",
+    "facebook": {
+      "status": "failed",
+      "error": "Start Phase Failed: No response",
+      "platform": "facebook"
+    }
   }
 ]
